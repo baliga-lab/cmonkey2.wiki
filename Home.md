@@ -15,4 +15,6 @@ Welcome to the cmonkey-python wiki!
   sudo apt-get install python-beautifulsoup
   sudo apt-get install git
   git clone https://github.com/weiju/cmonkey-python.git
+  cd cmonkey-python
+  ./run_tests.sh
 </pre>
