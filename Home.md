@@ -2,11 +2,11 @@ Welcome to the cmonkey-python wiki!
 
 == EC2 Setup (Performed using Ubuntu Oneiric Ocelot) ==
 
-* Search AMI from list of Ubuntu AMIs (e.g. oneiric 64 east): http://cloud.ubuntu.com/ami/
-* click on desired AMI ID -> will open in AWS console
-* select your desired instance size and security (e.g. large instance and HTTP/SSH open)
-* Define keypair, launch instance and log in
-* Install the required software
+1. Search AMI from list of Ubuntu AMIs (e.g. oneiric 64 east): http://cloud.ubuntu.com/ami/
+2. click on desired AMI ID -> will open in AWS console
+3. select your desired instance size and security (e.g. large instance and HTTP/SSH open)
+4. Define keypair, launch instance and log in
+5. Install the required software
 
 <pre>
   sudo apt-get install r-base-core
