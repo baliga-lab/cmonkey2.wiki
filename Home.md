@@ -1,6 +1,6 @@
 Welcome to the cmonkey-python wiki!
 
-== EC2 Setup (Performed using Ubuntu Oneiric Ocelot) ==
+## EC2 Setup (Performed using Ubuntu Oneiric Ocelot)
 
 1. Search AMI from list of Ubuntu AMIs (e.g. oneiric 64 east): http://cloud.ubuntu.com/ami/
 2. click on desired AMI ID -> will open in AWS console
