@@ -21,7 +21,10 @@ Download MEME suite:
 <pre>
   wget http://meme.nbcr.net/downloads/old_versions/meme_4.3.0.tar.gz
   ./configure --prefix=/opt/local --enable-dependency-tracking --enable-opt --disable-shared --disable-fast-install --enable-serial --enable-build-libxml2 --enable-build-libxslt --enable-static --with-gnu-ld
+  make test
+  sudo make install
 </pre>
+/opt/local/bin should be in your path to find MEME
 
 Get cmonkey-python:
 
