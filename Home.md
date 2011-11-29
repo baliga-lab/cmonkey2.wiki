@@ -14,6 +14,18 @@ Welcome to the cmonkey-python wiki!
   sudo apt-get install python-rpy2
   sudo apt-get install python-beautifulsoup
   sudo apt-get install git
+</pre>
+
+Download MEME suite:
+
+<pre>
+  wget http://meme.nbcr.net/downloads/old_versions/meme_4.3.0.tar.gz
+  ./configure --prefix=/opt/local --enable-dependency-tracking --enable-opt --disable-shared --disable-fast-install --enable-serial --enable-build-libxml2 --enable-build-libxslt --enable-static --with-gnu-ld
+</pre>
+
+Get cmonkey-python:
+
+<pre>
   git clone https://github.com/weiju/cmonkey-python.git
   cd cmonkey-python
   ./run_tests.sh
