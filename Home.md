@@ -23,6 +23,7 @@ Download MEME suite:
   ./configure --prefix=/opt/local --enable-dependency-tracking --enable-opt --disable-shared --disable-fast-install --enable-serial --enable-build-libxml2 --enable-build-libxslt --enable-static --with-gnu-ld
   make test
   sudo make install
+  sudo apt-get install csh
 </pre>
 Place /opt/local/bin in your search path so cmonkey-python can find the MEME tools
 
