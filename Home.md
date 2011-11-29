@@ -28,13 +28,13 @@ Place /opt/local/bin in your search path so cmonkey-python can find the MEME too
   sudo apt-get install git
 </pre>
 
-6. Download MEME suite (see notes about MEME), note that MEME requires csh in order to run:
+Download MEME suite (see notes about MEME), note that MEME requires csh in order to run:
 
 <pre>
   sudo apt-get install csh
 </pre>
 
-7. Get cmonkey-python:
+Get cmonkey-python:
 
 <pre>
   git clone https://github.com/weiju/cmonkey-python.git
