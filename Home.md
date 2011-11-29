@@ -24,7 +24,7 @@ Download MEME suite:
   make test
   sudo make install
 </pre>
-/opt/local/bin should be in your path to find MEME
+Place /opt/local/bin in your search path so cmonkey-python can find the MEME tools
 
 Get cmonkey-python:
 
