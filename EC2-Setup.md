@@ -31,3 +31,13 @@ Get cmonkey-python:
   cd cmonkey-python
   ./run_tests.sh
 </pre>
+
+If you want to use the Cluster Viewer:
+
+<pre>
+  sudo apt-get install openjdk-7-jre-headless
+  wget http://download.playframework.org/releases/play-2.0-RC3.zip
+  unzip play-2.0-RC3.zip
+</pre>
+
+Set your PATH to include play-2.0-RC3.zip
