@@ -21,6 +21,7 @@ Place /opt/local/bin in your search path so cmonkey-python can find the MEME too
 5. Install the required software
 
 <pre>
+  sudo apt-get update
   sudo apt-get install r-base-core
   sudo apt-get install python-scipy
   sudo apt-get install python-rpy2
