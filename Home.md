@@ -26,6 +26,7 @@ Place /opt/local/bin in your search path so cmonkey-python can find the MEME too
   sudo apt-get install python-scipy
   sudo apt-get install python-rpy2
   sudo apt-get install python-beautifulsoup
+  sudo apt-get install python-mysqldb
   sudo apt-get install git
 </pre>
 
