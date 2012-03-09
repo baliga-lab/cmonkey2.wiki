@@ -1,6 +1,6 @@
 Welcome to the cmonkey-python wiki!
 
-[MEME](MEME Setup)
+[MEME Setup](MEME)
 
 ## MEME Suite notes
 
