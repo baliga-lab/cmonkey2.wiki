@@ -1,5 +1,7 @@
 Welcome to the cmonkey-python wiki!
 
+[MEME](MEME Setup)
+
 ## MEME Suite notes
 
 cmonkey-python was tested with MEME 4.3.0. To install this MEME version, the following procedure was used:
