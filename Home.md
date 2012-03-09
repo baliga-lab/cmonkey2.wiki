@@ -1,6 +1,6 @@
 Welcome to the cmonkey-python wiki!
 
-[MEME Setup](MEME-Setup)
+[MEME Setup](wiki/MEME-Setup)
 
 
 ## EC2 Setup (Performed using Ubuntu Oneiric Ocelot)
