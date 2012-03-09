@@ -14,6 +14,8 @@
   sudo apt-get install python-beautifulsoup
   sudo apt-get install python-mysqldb
   sudo apt-get install git
+  sudo apt-get install openjdk-7-jre-headless
+  sudo apt-get install git
 </pre>
 
 Download MEME suite (see notes about MEME), note that MEME requires csh in order to run:
