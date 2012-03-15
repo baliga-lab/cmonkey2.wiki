@@ -1,3 +1,3 @@
 STRING files are tab-delimited files containing entries of the form
 
-Gene1<TAB>Gene2<TAB>Normalized Score
+Gene1&lt;TAB&gt;Gene2&lt;TAB&gt;Normalized Score
