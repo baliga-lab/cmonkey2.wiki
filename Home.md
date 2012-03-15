@@ -1,4 +1,5 @@
-Welcome to the cmonkey-python wiki!
+Welcome to the cmonkey-python Wiki!
+Find here details about the usage of cmonkey-python
 
 ## Selected Topics
 
