@@ -8,6 +8,7 @@ Find here details about the usage of cmonkey-python
 
 ## Selected Topics
 
+* [Setting up a cMonkey/Python run](wiki/Setting-up-a-cMonkey-Python-run)
 * [MEME Setup](wiki/MEME-Setup)
 * [EC2 Setup](wiki/EC2-Setup)
 * [Preparing STRING files](wiki/Preparing-String-Files)
