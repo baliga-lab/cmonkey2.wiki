@@ -13,4 +13,5 @@ Find here details about the usage of cmonkey-python
 * [MEME Setup](wiki/MEME-Setup)
 * [EC2 Setup](wiki/EC2-Setup)
 * [Preparing STRING files](wiki/Preparing-String-Files)
+* [The JSON output file format](wiki/JSON-output-format)
 * [Cluster Viewer](wiki/Cluster-Viewer)
