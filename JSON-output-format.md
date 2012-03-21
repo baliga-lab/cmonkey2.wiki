@@ -15,9 +15,9 @@ The format is as described in the following:
             [&lt;value1&gt;, ...],
             ...
           ]
-        }
+        }, ...
       ],
-    }
+    }, ...
   }
 }
 </pre>
