@@ -3,7 +3,9 @@ cMonkey-Python stores iteration results in the out directory as JSON files. This
 The format is as described in the following:
 <pre>
 {
-  "rows": ["row1", "row2", ...],
-  "columns": ["column1", "column2", ...]
+  "iteration": "<iteration-num>",
+  "rows": ["<row1>", "<row2>", ...],
+  "columns": ["column1", "column2", ...],
+  "motifs": {"<cluster>": {"<>"}}
 }
 </pre>
