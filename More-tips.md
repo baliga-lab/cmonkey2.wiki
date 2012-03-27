@@ -1,2 +1,3 @@
 * The IPython interactive Python console provides a lot of features that do not exist in the default Python console. It can be useful for interactive work, debugging, testing, or developing with cmonkey-python. It provides an interactive environment that is similar to the R console for R-cMonkey.
 http://ipython.org/
+* A utility for importing JSON output into R: http://cran.r-project.org/web/packages/RJSONIO/index.html
