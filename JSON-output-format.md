@@ -17,7 +17,7 @@ The format is as described in the following:
               "position": &lt;position&gt;,
               "gene": &lt;gene-name&gt;,
               "pvalue": &lt;p-value&gt;
-            }
+            }, ...
           ],
           "pssm": [
             [&lt;value1&gt;, ...],
