@@ -35,6 +35,8 @@ The result format is as described in the following:
 ## The statistics format
 Furthermore, cMonkey/Python also saves a normalized gene expression ratios file in tab-separated format and a number of statistics files in JSON format for the defined iterations.
 
+Cluster Viewer is a web based tool that can read and visualize information stored in this format.
+
 The statistics format is as described in the following:
 
 <pre>
