@@ -1,3 +1,5 @@
+## The result format
+
 cMonkey-Python stores iteration results in the out directory as JSON files. This has the advantage that there is no assumption about the system that processes the output, JSON is widely supported.
 
 The result format is as described in the following:
@@ -30,6 +32,7 @@ The result format is as described in the following:
 }
 </pre>
 
+## The statistics format
 Furthermore, cMonkey/Python also saves a normalized gene expression ratios file in tab-separated format and a number of statistics files in JSON format for the defined iterations.
 
 The statistics format is as described in the following:
