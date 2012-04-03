@@ -11,6 +11,14 @@ The format is as described in the following:
       "&lt;sequence-type&gt;": [
         {
           "motif-num": &lt;motif-num&gt;,
+          "evalue": &lt;e-value&gt;,
+          "annotations": [
+            {
+              "position": &lt;position&gt;,
+              "gene": &lt;gene-name&gt;,
+              "pvalue": &lt;p-value&gt;
+            }
+          ],
           "pssm": [
             [&lt;value1&gt;, ...],
             ...
