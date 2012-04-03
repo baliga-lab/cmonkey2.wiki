@@ -39,6 +39,14 @@ The statistics format is as described in the following:
 
 <pre>
 {
+  "median-residual": &lt;median-residual&gt;
+  "cluster": {
+    &lt;cluster-number&gt;: {
+      "num_rows": &lt;number of rows&gt;,
+      "num_columns": &lt;number of columns&gt;,
+      "residual": &lt;residual&gt;
+    }, ...
+  }
 }
 </pre>
 
