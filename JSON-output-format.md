@@ -18,7 +18,8 @@ The result format is as described in the following:
             {
               "position": &lt;position&gt;,
               "gene": &lt;gene-name&gt;,
-              "pvalue": &lt;p-value&gt;
+              "pvalue": &lt;p-value&gt;,
+              "reverse": &lt;true or false&gt;
             }, ...
           ],
           "pssm": [
