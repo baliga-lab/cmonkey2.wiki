@@ -8,6 +8,7 @@ The result format is as described in the following:
   "iteration": "&lt;iteration-num&gt;",
   "rows": {"&lt;cluster_num&gt;": ["&lt;row1&gt;", "&lt;row2&gt;", ...], ...},
   "columns": {"&lt;cluster_num&gt;": ["&lt;column1&gt;", "&lt;column2&gt;", ...], ...},
+  "residuals": {"&lt;cluster_num&gt;": ["&lt;res1&gt;", "&lt;res2&gt;", ...], ...},
   "motifs": {
     "&lt;cluster-num&gt;": {
       "&lt;sequence-type&gt;": [
