@@ -31,6 +31,7 @@ which returns a DataMatrix object with
   - `network.ScoringFunction`: Uses a list of weighted networks to calculate scores
   - `motif.MemeScoringFunction`: TODO
   - `motif.WeederScoringFunction`: TODO
+  - `scoring.ScoringFunctionCombiner`: A function module that represents an aggregate of one or more functions that are weighted and combined.
 
 It is recommended to extend the base class `scoring.ScoringFunctionBase`, to automatically inherit access to some useful and commonly used functionality.
 
