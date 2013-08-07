@@ -38,5 +38,5 @@ which returns a DataMatrix object with
 
 #### Column scoring modules
 
-  - <b>ColumnScoringFunction</b>: This is the default condition scoring function
+  - `ColumnScoringFunction`: This is the default condition scoring function
 
