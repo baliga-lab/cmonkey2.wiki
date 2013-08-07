@@ -24,19 +24,25 @@ A cMonkey scoring module is a class that implements the method
 
 which returns a DataMatrix object with
 
-  - num_genes rows and num_clusters columns for a row scoring module where each cell contains the score for each gene-cluster combination
-  - num_conditions rows and num_clusters columns for a column scoring module where each cell contains the score for each condition-cluster combination
+  - `num_genes` rows and `num_clusters` columns for a row scoring module where each cell contains the score for each gene-cluster combination
+  - `num_conditions` rows and `num_clusters` columns for a column scoring module where each cell contains the score for each condition-cluster combination
 
 ### System defined scoring modules
 
 #### Row scoring modules
 
-  - `RowScoringFunction`: This is the standard row scoring function
+  - `microarray.RowScoringFunction`: This is the standard row scoring function
   - `network.ScoringFunction`: Uses a list of weighted networks to calculate scores
   - `motif.MemeScoringFunction`: TODO
   - `motif.WeederScoringFunction`: TODO
 
+It is recommended to extend the base class `scoring.ScoringFunctionBase`, to automatically inherit access to some useful and commonly used functionality.
+
 #### Column scoring modules
 
-  - `ColumnScoringFunction`: This is the default condition scoring function
+  - `scoring.ColumnScoringFunction`: This is the default condition scoring function
 
+
+### Howto implement your own scoring module
+
+TODO
