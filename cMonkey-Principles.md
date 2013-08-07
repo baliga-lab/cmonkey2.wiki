@@ -32,6 +32,9 @@ which returns a DataMatrix object with
 #### Row scoring modules
 
   - <b>RowScoringFunction</b>: This is the standard row scoring function
+  - <b>network.ScoringFunction</b>: Uses a list of weighted networks to calculate scores
+  - <b>motif.MemeScoringFunction</b>: TODO
+  - <b>motif.WeederScoringFunction</b>: TODO
 
 #### Column scoring modules
 
