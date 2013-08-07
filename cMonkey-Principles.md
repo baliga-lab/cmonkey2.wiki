@@ -8,7 +8,7 @@ TODO
 
 ### Core algorithm
 
-The core algorithm of cMonkey is a scheduler that executes specific scoring modules at user-defined iterations and with a user-defined scoring weight. There are two distinct classes of scoring modules:
+At the heart of the cMonkey algorithm is a scheduler that executes specific scoring modules at user-defined iterations and with a user-defined scoring weight. There are two distinct classes of scoring modules:
 
   - Row scoring modules are based on the input matrix's rows (or genes). The user may define an arbitrary number of row scoring modules in a run.
   - Column scoring modules are based on the input matrix's columns (or conditions). Currently, only a single column scoring function per run is supported
