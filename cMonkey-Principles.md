@@ -26,3 +26,14 @@ which returns a DataMatrix object with
 
   - num_genes rows and num_clusters columns for a row scoring module where each cell contains the score for each gene-cluster combination
   - num_conditions rows and num_clusters columns for a column scoring module where each cell contains the score for each condition-cluster combination
+
+### System defined scoring modules
+
+#### Row scoring modules
+
+  - <b>RowScoringFunction</b>: This is the standard row scoring function
+
+#### Column scoring modules
+
+  - <b>ColumnScoringFunction</b>: This is the default condition scoring function
+
