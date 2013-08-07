@@ -16,4 +16,13 @@ At the heart of the cMonkey algorithm is a scheduler that executes specific scor
 
 ### Anatomy of a scoring module
 
-TODO
+A cMonkey scoring module is a class that implements the method
+
+<code>
+  def compute(self, iteration_result, reference_matrix=None)
+</code>
+
+which returns a DataMatrix object with
+
+  - num_genes rows and num_clusters columns for a row scoring module where each cell contains the score for each gene-cluster combination
+  - num_conditions rows and num_clusters columns for a column scoring module where each cell contains the score for each condition-cluster combination
