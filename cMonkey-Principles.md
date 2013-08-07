@@ -2,6 +2,10 @@ In order to use cMonkey for a computation, a user needs to setup a **cMonkey run
 
 cMonkey Python supports the user by providing the **CMonkeyRun** class which contains a framework for executing a run. The user can override certain configuration parameters or its methods to customize the run.
 
+### Architecture
+
+TODO
+
 ### Anatomy of a scoring module
 
 TODO
