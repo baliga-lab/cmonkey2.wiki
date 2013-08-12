@@ -8,7 +8,7 @@ Find here details about the usage of cmonkey-python
 
 ## Selected Topics
 
-* [Walkthoruhg of a complete cMonkey Run](wiki/walkthrough)
+* [Walkthorugh of a complete cMonkey Run](wiki/walkthrough)
 * [cMonkey Principles](wiki/cMonkey-Principles)
 * [Standardized Input Data File Formats](wiki/stanardized-input)
 * [Result Database Schema](wiki/database-schema)
