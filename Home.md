@@ -18,3 +18,4 @@ Find here details about the usage of cmonkey-python
 * [Preparing STRING files](wiki/Preparing-String-Files)
 * [Cluster Viewer](wiki/Cluster-Viewer)
 * [More tips for running, debugging, developing](wiki/more-tips)
+* [Source code documentation](http://networks.systemsbiology.net/static/cmonkey/cmonkey-pydoc/cmonkey.datamatrix.html)
