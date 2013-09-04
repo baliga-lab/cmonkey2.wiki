@@ -28,5 +28,4 @@ After the run is finished, the results will be available in the directory `your 
   * `ratios.tsv.gz` - the normalized input matrix
   * `cmonkey_run.db` - the results of the cmonkey run, stored in sqlite3 format
 
-These formats were selected for easier data interchange.
-
+See [file formats](wiki/file-formats) for a more detailed description of the result data format.
