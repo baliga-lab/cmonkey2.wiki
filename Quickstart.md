@@ -23,3 +23,10 @@ cMonkey/Python comes with a monitoring application, which automatically reads th
 The monitoring application will be started and can be viewed by opening a web browser and
 entering the address `http://localhost:9000`.
 
+After the run is finished, the results will be available in the directory `your cmonkey-python directory/out` path, which contains among other files contains the important result files:
+
+  * `ratios.tsv.gz` - the normalized input matrix
+  * `cmonkey_run.db` - the results of the cmonkey run, stored in sqlite3 format
+
+These formats were selected for easier data interchange.
+
