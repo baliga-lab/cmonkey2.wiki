@@ -34,6 +34,8 @@ is used for several purposes:
   - gene synonyms
   - genomic information
 
+In general, RSAT data files can contain any number of comments that start with "--".
+
 The user can specify the RSAT organism explicitly via the `--rsat_organism` parameter on the command line, otherwise, it will attempt to derive the name through the mandatory KEGG organism code.
 
 #### RSAT organism file
@@ -63,8 +65,14 @@ These files are used by cMonkey to create the synonym table for alternative gene
 
 `<Accession ID><TAB><name><primary|alternate>`
 
-**Example:**
-TODO
+**Example (file name "Halobacterium_sp_feature_names"):**
+```txt
+  NP_045946.1<TAB>VNG7001<TAB>primary
+  NP_045946.1<TAB>1446803<TAB>alternate
+  NP_045946.1<TAB>10803548<TAB>alternate
+  NP_045946.1<TAB>NP_045946.1<TAB>alternate
+  ...
+```
 
 #### RSAT feature files
 
