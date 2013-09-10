@@ -97,4 +97,19 @@ ttgacccactgaatcacgtctgaccgcgcgtacgcggtcacttgcggtgccgttttctttgttaccgacgaccgaccagc
 
 ### STRING protein-protein interactions
 
+Protein-protein interaction network files have a very simple structure, each line in the file defines a a network edge with a weight, and each file is compressed with gzip, so the naming scheme is `<NCBI code>.gz`.
+
+**Example (file name "64091.gz"):**
+```txt
+  VNG0001H<TAB>VNG0002G<TAB>865
+  VNG0001H<TAB>VNG0003C<TAB>802
+  VNG0001H<TAB>VNG0005H<TAB>561
+...
+```
+
 ### Microbes Online operon files
+
+**Example:**
+TODO
+```txt
+```
