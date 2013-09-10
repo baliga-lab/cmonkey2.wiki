@@ -17,6 +17,14 @@ The most basic and mandatory input is gene expression data. This should be speci
 The expression file can either be uncompressed or in gzip format (in this case, it should have
 a .gz suffix).
 
+**Example:**
+
+```txt
+  X<TAB>Cond 1<TAB>Cond 2
+  Gene1<TAB>1.213<TAB>-1.412
+  ...
+```
+
 ### RSAT information
 
 The RSAT database is central to cMonkey's automatic retrieval of organism information. It
@@ -28,10 +36,16 @@ is used for several purposes:
 
 The user can specify the RSAT organism explicitly via the `--rsat_organism` parameter on the command line, otherwise, it will attempt to derive the name through the mandatory KEGG organism code.
 
+**Example:**
+TODO
+
 #### RSAT organism file
 
 The contents of this file is only used to look for the occurrence of the word "Eukaryota". In
 this case, the organism will be marked as a eukaryote, otherwise, it will be assumed as prokaryote.
+
+**Example:**
+TODO
 
 #### RSAT names file
 
@@ -40,11 +54,17 @@ Only one line is needed in the format
 
 `<NCBI code><TAB><RSAT organism name>`
 
+**Example:**
+TODO
+
 #### RSAT feature name files
 
 These files are used by cMonkey to create the synonym table for alternative gene names. It should have the name `<RSAT organism name>_feature_names` and each line has the format
 
 `<Accession ID><TAB><name><primary|alternate>`
+
+**Example:**
+TODO
 
 #### RSAT feature files
 
