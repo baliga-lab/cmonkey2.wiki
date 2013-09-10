@@ -109,8 +109,10 @@ Protein-protein interaction network files have a very simple structure, each lin
 
 ### Microbes Online operon files
 
-**Example:**
-TODO
+These files are typically provided by Microbes Online and define operon relationships of genes. These are only used for prokaryotic organisms. The name scheme that cmonkey uses for such files is `gnc<NCBI code>.named`. See example for the format of the lines in a file.
+
+**Example (file name "gnc64091.named"):**
+
 ```txt
 Gene1<TAB>Gene2<TAB>SysName1<TAB>SysName2<TAB>Name1<TAB>Name2<TAB>bOp<TAB>pOp<TAB>Sep<TAB>MOGScore<TAB>GOScore<TAB>COGSim<TAB>ExprSim
 68130<TAB>68131<TAB>VNG0001H<TAB>VNG0002G<TAB>VNG0001H<TAB>yvrO<TAB>TRUE<TAB>0.950<TAB>-3.000<TAB>0.000<TAB>NA<TAB>N<TAB>0.791
