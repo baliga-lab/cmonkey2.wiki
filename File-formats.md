@@ -42,7 +42,13 @@ Only one line is needed in the format
 
 #### RSAT feature name files
 
+These files are used by cMonkey to create the synonym table for alternative gene names. It should have the name `<RSAT organism name>_feature_names` and each line has the format
+
+`<Accession ID><TAB><name><primary|alternate>`
+
 #### RSAT feature files
+
+#### RSAT sequence files
 
 ### STRING protein-protein interactions
 
