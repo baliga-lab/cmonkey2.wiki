@@ -10,7 +10,7 @@ Find here details about the usage of cmonkey-python
 
 * [Quickstart](wiki/quickstart)
 * [cMonkey Principles](wiki/cMonkey-Principles)
-* [Standardized Input Data File Formats](wiki/file-formats)
+* [Standardized Input Data File Formats](wiki/input-file-formats)
 * [Result Database Schema](wiki/database-schema)
 * [Setting up a cMonkey/Python run](wiki/Setting-up-a-cMonkey-Python-run)
 * [MEME Setup](wiki/MEME-Setup)
