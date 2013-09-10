@@ -36,26 +36,26 @@ is used for several purposes:
 
 The user can specify the RSAT organism explicitly via the `--rsat_organism` parameter on the command line, otherwise, it will attempt to derive the name through the mandatory KEGG organism code.
 
-**Example:**
-TODO
-
 #### RSAT organism file
 
 The contents of this file is only used to look for the occurrence of the word "Eukaryota". In
 this case, the organism will be marked as a eukaryote, otherwise, it will be assumed as prokaryote.
 
-**Example:**
-TODO
+**Example (file name "rsat_Halobacterium_sp"):**
+
+`64091<TAB>Archaea; Euryarchaeota; Halobacteria; Halobacteriales; Halobacteriaceae; Halobacterium`
+
 
 #### RSAT names file
 
 cMonkey uses this file to determine the NCBI taxonomy id of the organism. To provide a user-defined names file, it should have the name `rsatnames_<rsat organism name>`.
 Only one line is needed in the format
 
-`<NCBI code><TAB><RSAT organism name>`
+`<NCBI code><TAB><RSAT organism name><TAB>primary`
 
-**Example:**
-TODO
+**Example (file name "rsatnames_Halobacterium_sp"):**
+
+`64091<TAB>Halobacterium sp. NRC-1<TAB>primary`
 
 #### RSAT feature name files
 
