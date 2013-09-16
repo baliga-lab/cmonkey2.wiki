@@ -49,5 +49,41 @@ residual  decimal
 ```
 Stores the residual values for each iteration and cluster.
 
+**motif_infos**
+```SQL
+iteration int
+gene_num  int
+position  int
+reverse   boolean
+pvalue    decimal
+```
 
+**motif_annotations**
+```SQL
+motif_info_id int
+iteration     int
+gene_num      int
+position      int
+reverse       boolean
+pvalue        decimal
+```
 
+**motif_pssm_rows**
+
+```SQL
+motif_info_id int
+iteration     int
+row           int
+a             decimal
+c             decimal
+g             decimal
+t             decimal
+```
+
+**motif_pvalues**
+```SQL
+iteration int
+cluster   int
+gene_num  int
+pvalue    decimal
+```
