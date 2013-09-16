@@ -7,6 +7,12 @@
 
 #### Starting the run
 
+cmonkey-python is typically started by running the frontend shell script `run_cmonkey.sh` with additional parameters.
+
+Example:
+
+`./run_cmonkey.sh --organism hal --ratios ratios.tsv`
+
 #### Pre-processing steps
 
 #### What is happening at each iteration
