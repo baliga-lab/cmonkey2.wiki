@@ -1,6 +1,9 @@
 #### Setting up for cMonkey run
 * Input required
+  The only required input is the gene expression matrix and the KEGG organism code
+
 * Input optional
+  
 
 #### Starting the run
 
