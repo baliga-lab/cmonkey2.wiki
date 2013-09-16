@@ -6,15 +6,15 @@ cmonkey-python writes the results of its computation to an SQLite database. This
 
 **run_infos**
 ```SQL
-  start_time timestamp
-  finish_time timestamp
+  start_time     timestamp
+  finish_time    timestamp
   num_iterations int
   last_iteration int
-  organism text
-  species text
-  num_rows int
-  num_columns int
-  num_clusters int
+  organism       text
+  species        text
+  num_rows       int
+  num_columns    int
+  num_clusters   int
 ```
 
 This table represents the current information about a cmonkey run and only stores a single entry that is continuously updated until a run is finished.
@@ -23,7 +23,7 @@ This table represents the current information about a cmonkey run and only store
 
 ```SQL
 order_num int
-name text
+name      text
 ```
 
 These two tables are structurally identical. They reflect the structure of the input gene expression matrix, to preserve the order of the rows and columns, their order is stored as well.
