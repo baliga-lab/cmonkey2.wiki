@@ -4,6 +4,8 @@ cmonkey-python writes the results of its computation to an SQLite database. This
 
 ### Tables
 
+**Note:** *The tables ending in `_stats` are only used in the cluster_viewer application and are subject to change.*
+
 **run_infos**
 ```SQL
   start_time     timestamp
