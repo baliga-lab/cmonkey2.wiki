@@ -15,7 +15,18 @@ Example:
 
 #### Pre-processing steps
 
+Before cmonkey runs the scoring iterations, it ensures that the required data is in place:
+
+  - normalizing the ratio matrix
+  - retrieve organism information from RSAT
+  - build gene synonym lookup table
+  - retrieve gene locations
+  - download and normalize operon network from Microbes Online (if necessary)
+  - download and normalize STRING network (if necessary)
+
 #### What is happening at each iteration
+
+Scoring in cmonkey is done by following a user-defined schedule.
 
 #### Inside a scoring module
 
