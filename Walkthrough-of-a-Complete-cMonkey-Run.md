@@ -13,7 +13,13 @@ Example:
 
 `./run_cmonkey.sh --organism hal --ratios ratios.tsv`
 
-#### Pre-processing steps
+The following phases will be executed:
+
+  1. Initialization
+  2. Scoring
+  3. Post-processing
+
+#### Initialization steps
 
 Before cmonkey runs the scoring iterations, it ensures that the required data is in place:
 
@@ -26,7 +32,15 @@ Before cmonkey runs the scoring iterations, it ensures that the required data is
 
 #### What is happening at each iteration
 
-Scoring in cmonkey is done by following a user-defined schedule.
+These are the essential steps in cmonkey iteration:
+
+  1. run row scoring functions
+  2. run column scoring function
+  3. use scores to update membership
+
+Each scoring function can be individually configured to follow a specific schedule and the how much its results contribute in the final combined score.
+
+It should be noted that motif scoring has two schedules, one for running the MEME suite pipeline and another one to apply the results of the MEME suite pipeline step to the current clusters memberships.
 
 #### Inside a scoring module
 
