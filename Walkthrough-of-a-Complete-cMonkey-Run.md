@@ -44,6 +44,19 @@ It should be noted that motif scoring has two schedules, one for running the MEM
 
 #### Inside a scoring module
 
+The building blocks of a cmonkey run are scoring modules. A scoring module is a Python class that implements the methods
+
+```Python
+def compute(self, iteration_result, reference_matrix)
+def compute_force(self, iteration_result, reference_matrix)
+```
+
+The only difference between these do functions is that `compute_force()` always performs a computation, while `compute()` only runs in the iterations it is scheduled for.
+
+The result of these calls is a DataMatrix object, where the columns represent the clusters, and the rows represent the genes or conditions, depending on whether the scoring function is a row or a column scoring function. Each cell in the matrix contains a score for a gene/condition in a specific cluster.
+
+cmonkey-python comes with a number of built-in scoring modules, which are part of the standard scoring setup. It is possible to create user-defined scoring modules, in this case it is recommended to inherit from the ScoringFunctionBase class, which provides a lot of useful functionality.
+
 #### Monitoring progress
 
 #### Post-processing steps
