@@ -65,6 +65,8 @@ Throughout the computation, cmonkey-python writes out its progress into its resu
 
 #### Result data format
 
+Please see details about the result database schema [here](wiki/database-schema)
+
 #### Viewing results
 
 #### Plugging in cMonkery Results for downstream analysis
