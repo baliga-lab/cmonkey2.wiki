@@ -59,6 +59,8 @@ cmonkey-python comes with a number of built-in scoring modules, which are part o
 
 #### Monitoring progress
 
+Throughout the computation, cmonkey-python writes out its progress into its result database. Users can directly query the data contained in the database using regular data extraction tools. cmonkey-python also comes with a web browser-based monitoring application, called cluster_viewer that can be used to view a graphical representation of the run.
+
 #### Post-processing steps
 
 #### Result data format
