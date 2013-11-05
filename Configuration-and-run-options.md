@@ -33,5 +33,4 @@ We can define even more flexible schedules by combining a set of sub-schedules w
 schedule=15:42:300,100
 ```
 
-The above schedule says "run MEME in iteration 15, 42 and starting from 300, every 100 iterations".
-
+The above schedule says "run MEME in iteration 15, 42 and starting from 300, every 100 iterations". These principles can be applied to any setting that defines a schedule, e.g. network scoring, row scoring etc.
