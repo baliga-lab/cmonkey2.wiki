@@ -9,6 +9,7 @@ Find here details about the usage of cmonkey-python
 ## Selected Topics
 
 * [Quickstart](wiki/quickstart)
+* [Installation of the Debian package](wiki/debian)
 * [Walkthrough of a Complete cMonkey Run](wiki/Walkthrough-of-a-Complete-cMonkey-Run)
 * [cMonkey Principles](wiki/cMonkey-Principles)
 * [Configuration and run options](wiki/configuration-and-run-options)
