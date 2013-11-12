@@ -7,7 +7,7 @@ On the command line, we enter the following commands:
 
 ```bash
     cd <your cmonkey-python directory>
-    ./run_cmonkey.sh --ratios halo_ratios5.tsv --organism hal
+    ./cmonkey.py --ratios halo_ratios5.tsv --organism hal
 ```
 
 The clustering application will now run with its default settings and automatically download the auxiliary data it needs from the web. Please ensure that you have a working internet connection. On our test system (Intel i7, 8 GB RAM), this data set finishes in about 1 hour.
