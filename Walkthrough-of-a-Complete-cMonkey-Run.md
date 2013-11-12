@@ -11,7 +11,7 @@ cmonkey-python is typically started by running the frontend shell script `run_cm
 
 Example:
 
-`./run_cmonkey.sh --organism hal --ratios ratios.tsv`
+`./cmonkey.py --organism hal --ratios ratios.tsv`
 
 The following phases will be executed:
 
