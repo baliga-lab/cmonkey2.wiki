@@ -11,7 +11,7 @@ sudo apt-get -f install
 ```
 to instruct your Debian/Ubuntu system to install the required dependencies.
 
-Note that in order to use MEME, you will need to have MEME installed and installed in your $PATH.
+Note that in order to use MEME, you will need to have MEME installed and available in your $PATH.
 
 
 
