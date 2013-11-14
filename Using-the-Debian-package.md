@@ -1,5 +1,7 @@
 To simplify system setup for Debian and Ubuntu users, cmonkey-python is also made available as a Debian package.
 
+### Installation
+
 You can install this together with its dependencies using
 
 ```
@@ -13,7 +15,7 @@ to instruct your Debian/Ubuntu system to install the required dependencies.
 
 Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>.
 
-** Recommendation for usage
+### Usage
 
 Using the Debian package will make the <code>cmonkey-python</code> command available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. cmonkey-python creates a cache and out directory in that directory by default.
 
