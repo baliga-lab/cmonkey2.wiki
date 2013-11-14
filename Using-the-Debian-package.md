@@ -11,7 +11,14 @@ sudo apt-get -f install
 ```
 to instruct your Debian/Ubuntu system to install the required dependencies.
 
-Note that in order to use MEME, you will need to have MEME installed and available in your $PATH.
+Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>.
 
+** Recommendation for usage
+
+Using the Debian package will make the <code>cmonkey-python</code> command available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. cmonkey-python creates a cache and out directory in that directory by default.
+
+```
+cmonkey-python --organism <your organism> --ratios <your_ratios.tsv>
+```
 
 
