@@ -24,4 +24,9 @@ Using the Debian package will make the <code>cmonkey-python</code> command avail
 cmonkey-python --organism <your organism> --ratios <your_ratios.tsv>
 ```
 
+### Uninstall cmonkey-python from your system
+
+```
+dpkg -r cmonkey-python
+```
 
