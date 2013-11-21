@@ -2,7 +2,7 @@ Welcome to the cmonkey-python Wiki!
 
 ## Introduction
 
-cMonkey is a machine learning based method to discover clusters for given gene expression profiles. It can also incorporate additional information such as operons or protein-protein interactions as well as biological motifs and aggregate these into a combined score for improving the clustering.
+cMonkey is a machine learning algorithm and data integration framework which aims to discover co-regulated modules, or bicluster in gene expression profiles. It does so by integrating additional prior information such as operons, gene functions, or protein-protein interactions as well as the de novo detection of cis-regulatory DNA sequence motifs, and aggregate these into a combined score for improving the clustering.
 
 Find here details about the usage of cmonkey-python
 
