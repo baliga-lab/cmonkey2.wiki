@@ -1,4 +1,4 @@
-To simplify system setup for Debian and Ubuntu users, cmonkey-python is also made available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0_all.deb).
+To simplify system setup for Debian and Ubuntu users, cmonkey-python is also made available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.1-1_all.deb).
 
 ### Installation
 
