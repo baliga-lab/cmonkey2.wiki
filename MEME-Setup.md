@@ -7,7 +7,8 @@ Tested version include 4.3.0, 4.8.1 and 4.9.0 and cmonkey-python can automatical
 To install this MEME version, the following procedure was used:
 
 <pre>
-  wget http://meme.nbcr.net/downloads/old_versions/meme_4.3.0.tar.gz
+  wget http://ebi.edu.au/ftp/software/MEME/4.3.0/meme_4.3.0.tar.gz
+  tar -xvzf meme_4.3.0.tar.gz; cd meme_4.3.0
   ./configure --prefix=&lt;your prefix&gt; --enable-dependency-tracking --enable-opt --disable-shared --disable-fast-install --enable-serial --enable-build-libxml2 --enable-build-libxslt --enable-static --with-gnu-ld
   make
   make test
