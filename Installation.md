@@ -1,6 +1,20 @@
-To simplify system setup for Debian and Ubuntu users, cmonkey-python is also made available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.1-1_all.deb).
+### Installation (git)
 
-### Installation
+Installation via git is the best way to keep your copy of cmonkey-python up-to-date. However, there are additional dependencies that you will need to install separately. On Ubuntu, these can all be installed using
+
+```
+sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup python-mysqldb
+```
+
+If you will be running the cmonkey viewer/monitor, you will need two extra packages:
+
+```
+sudo apt-get install python-cherrypy3 python-routes
+```
+
+### Installation (Debian package)
+
+To simplify system setup for Debian and Ubuntu users, cmonkey-python is also made available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.1-1_all.deb).
 
 You can install this together with its dependencies using
 
@@ -15,7 +29,6 @@ to instruct your Debian/Ubuntu system to install the required dependencies.
 
 Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html).
 
-
 ### Usage
 
 Using the Debian package will make the <code>cmonkey-python</code> command available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. cmonkey-python creates a cache and out directory in that directory by default.
@@ -29,4 +42,3 @@ cmonkey-python --organism <your organism> --ratios <your_ratios.tsv>
 ```
 dpkg -r cmonkey-python
 ```
-
