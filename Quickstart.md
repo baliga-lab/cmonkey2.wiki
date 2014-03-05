@@ -15,13 +15,12 @@ The clustering application will now run with its default settings and automatica
 cMonkey/Python comes with a monitoring application, which automatically reads the output data and generates statistics about the run currently in progress.
 
 ```bash
-    cd <your cmonkey-python directory>/cluster_viewer
-    play
-    run
+    cd <your cmonkey-python directory>
+    python cmviewer/main.py
 ```
 
 The monitoring application will be started and can be viewed by opening a web browser and
-entering the address `http://localhost:9000`.
+entering the address `http://localhost:8080/1`.
 
 After the run is finished, the results will be available in the directory `your cmonkey-python directory/out` path, which contains among other files contains the important result files:
 
