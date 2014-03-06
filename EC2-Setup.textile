@@ -4,8 +4,9 @@
 2. click on desired AMI ID -> will open in AWS console
 3. select your desired instance size and security (e.g. large instance and HTTP/SSH open)
 4. Define keypair, launch instance and log in
-5. Install the required software
+5. [Instal](wiki/installation) the required software
 
+<!--
 <pre>
   sudo apt-get update
   sudo apt-get install r-base-core
@@ -42,3 +43,5 @@ If you want to use the Cluster Viewer:
 </pre>
 
 Set your PATH to include play-2.0-RC3.zip
+
+-->
