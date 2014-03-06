@@ -1,4 +1,4 @@
-## EC2 Setup (Performed using Ubuntu Oneiric Ocelot)
+### EC2 Setup (Performed using Ubuntu Oneiric Ocelot)
 
 1. Search AMI from list of Ubuntu AMIs (e.g. oneiric 64 east): http://cloud.ubuntu.com/ami/
 2. click on desired AMI ID -> will open in AWS console
@@ -6,7 +6,7 @@
 4. Define keypair, launch instance and log in
 5. [Instal](wiki/installation) the required software
 
-<!--
+<!---
 <pre>
   sudo apt-get update
   sudo apt-get install r-base-core
