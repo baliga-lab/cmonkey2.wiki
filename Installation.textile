@@ -6,6 +6,14 @@ Installation via git is the best way to keep your copy of cmonkey-python up-to-d
 sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup python-mysqldb
 ```
 
+Install git, and download and test the package:
+```
+sudo apt-get install git
+git clone https://github.com/weiju/cmonkey-python.git
+cd cmonkey-python
+./run_tests.sh
+```
+
 If you will be running the cmonkey viewer/monitor, you will need two extra packages:
 
 ```
