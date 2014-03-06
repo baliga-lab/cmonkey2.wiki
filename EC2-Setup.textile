@@ -7,7 +7,7 @@
 5. [Install](installation) the required software
 
 Below is old instructions, now all are on the [Installation](installation) page.
-<pre>
+```
   sudo apt-get update
   sudo apt-get install r-base-core
   sudo apt-get install python-scipy
@@ -15,26 +15,26 @@ Below is old instructions, now all are on the [Installation](installation) page.
   sudo apt-get install python-beautifulsoup
   sudo apt-get install python-mysqldb
   sudo apt-get install git
-</pre>
+```
 
 Download MEME suite (see notes about MEME), note that MEME requires csh in order to run:
 
-<pre>
+```
   sudo apt-get install csh
-</pre>
+```
 
 Get cmonkey-python:
 
-<pre>
+```
   git clone https://github.com/weiju/cmonkey-python.git
   cd cmonkey-python
   ./run_tests.sh
-</pre>
+```
 
 If you want to use the Cluster Viewer:
 
-<pre>
+```
   sudo apt-get install python-cherrypy3
   sudo apt-get install python-routes
-</pre>
+```
 
