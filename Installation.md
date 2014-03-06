@@ -31,9 +31,10 @@ to instruct your Debian/Ubuntu system to install the required dependencies.
 
 Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html).
 
-The cmonkey-python distribution contains a MEME installation script which will download, configure, compile, and locally install the relevant MEME suite tools in the current working directory. Simply execute
+The cmonkey-python distribution contains a MEME installation script which will download, configure, compile, and locally install the relevant MEME suite tools in the current working directory. MEME requires csh. Simply execute
 
 ```
+sudo apt-get install csh   ## or tcsh
 tools/install_meme.sh
 ```
 
