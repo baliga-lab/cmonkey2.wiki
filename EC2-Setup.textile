@@ -4,9 +4,9 @@
 2. click on desired AMI ID -> will open in AWS console
 3. select your desired instance size and security (e.g. large instance and HTTP/SSH open)
 4. Define keypair, launch instance and log in
-5. [Instal](wiki/installation) the required software
+5. [Install](installation) the required software
 
-<!---
+Below is old instructions, now all are on the [Installation](installation) page.
 <pre>
   sudo apt-get update
   sudo apt-get install r-base-core
@@ -36,12 +36,7 @@ Get cmonkey-python:
 If you want to use the Cluster Viewer:
 
 <pre>
-  sudo apt-get install openjdk-7-jre-headless
-  sudo apt-get install openjdk-7-jdk
-  wget http://download.playframework.org/releases/play-2.0-RC3.zip
-  unzip play-2.0-RC3.zip
+  sudo apt-get install python-cherrypy3
+  sudo apt-get install python-routes
 </pre>
 
-Set your PATH to include play-2.0-RC3.zip
-
--->
