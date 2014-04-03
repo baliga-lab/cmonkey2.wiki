@@ -42,4 +42,4 @@ It is recommended to extend the base class `scoring.ScoringFunctionBase`, to aut
 
 ### How to implement your own scoring module
 
-TODO
+The simplest way to implement your own scoring module is to derive from scoring.ScoringFunctionBase. This base class provides all necessary infrastructure for scheduling and basic configuration.
