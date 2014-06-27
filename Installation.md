@@ -17,7 +17,7 @@ cd cmonkey-python
 If you will be running the cmonkey viewer/monitor, you will need two extra packages:
 
 ```
-sudo apt-get install python-cherrypy3 python-routes
+sudo apt-get install python-cherrypy3 python-routes python-jinja2
 ```
 
 ### Installation (Debian package)
