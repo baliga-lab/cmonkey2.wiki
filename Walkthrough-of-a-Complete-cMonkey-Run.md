@@ -69,4 +69,6 @@ Please see details about the result database schema [here](wiki/database-schema)
 
 #### Viewing results
 
-#### Plugging in cMonkery Results for downstream analysis
+Please see details about how to view results [here](wiki/cmviewer)
+
+#### Plugging in cMonkey Results for downstream analysis
