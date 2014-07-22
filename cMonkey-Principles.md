@@ -29,8 +29,8 @@ which returns a DataMatrix object with
 
   - `microarray.RowScoringFunction`: This is the standard row scoring function
   - `network.ScoringFunction`: Uses a list of weighted networks to calculate scores
-  - `motif.MemeScoringFunction`: TODO
-  - `motif.WeederScoringFunction`: TODO
+  - `motif.MemeScoringFunction`: Calculates scores based on an external tool pipeline of meme and mast
+  - `motif.WeederScoringFunction`: Calculates scores based on an external tool pipeline of weeder and mast
   - `scoring.ScoringFunctionCombiner`: A function module that represents an aggregate of one or more functions that are weighted and combined.
 
 It is recommended to extend the base class `scoring.ScoringFunctionBase`, to automatically inherit access to some useful and commonly used functionality.
