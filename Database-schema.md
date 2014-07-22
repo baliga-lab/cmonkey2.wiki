@@ -50,13 +50,30 @@ residual  decimal
 Stores the residual values for each iteration and cluster.
 
 **motif_infos**
+
 ```SQL
 iteration int
-gene_num  int
-position  int
-reverse   boolean
-pvalue    decimal
+cluster   int
+seqtype   text
+motif_num int
+evalue    decimal
 ```
+
+Basic information about a motif that cmonkey thinks is associated with a specific cluster.
+
+**meme_motif_sites**
+
+```SQL
+motif_info_id int
+seq_name      int
+reverse       boolean
+start         int
+pvalue        decimal
+flank_left    text
+seq           text
+flank_right   text
+```
+Detailed positional MEME information for a motif.
 
 **motif_annotations**
 ```SQL
@@ -67,6 +84,8 @@ position      int
 reverse       boolean
 pvalue        decimal
 ```
+
+Positional information for a motif that was obtained from MAST.
 
 **motif_pssm_rows**
 
@@ -80,10 +99,12 @@ g             decimal
 t             decimal
 ```
 
-**motif_pvalues**
+Rows of the PSSM for a motif.
+
+**global_background**
+
 ```SQL
-iteration int
-cluster   int
-gene_num  int
-pvalue    decimal
+subsequence text
+pvalue     decimal
 ```
+If the run uses a global background file, this table stores the entries that were generated.
