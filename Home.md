@@ -19,6 +19,6 @@ Find here details about the usage of cmonkey-python
 * [MEME Setup](wiki/MEME-Setup)
 * [EC2 Setup](wiki/EC2-Setup)
 * [Preparing STRING files](wiki/preparing-string-files)
-* [Cluster Viewer](wiki/Cluster-Viewer)
+* [View statistics in cMonkey Viewer](wiki/cmviewer)
 * [More tips for running, debugging, developing](wiki/more-tips)
 * [Source code documentation](http://networks.systemsbiology.net/static/cmonkey/cmonkey-pydoc/cmonkey.datamatrix.html)
