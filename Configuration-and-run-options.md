@@ -9,6 +9,16 @@ The user can specify her own settings by providing a custom configuration file a
 
 Some parameters can also be provided on the command line. In general, the settings in the user provided configuration file override the default parameters and command line parameters override configuration file parameters.
 
+## Command line options
+
+A current list of available command line options and their meaning in cmonkey.py can be retrieved by entering
+
+```
+cmonkey.py --help
+```
+
+
+
 ## Scheduling
 
 Scheduling is a central part of cMonkey. It defines in which iterations certain parts of the scoring algorithm will be active. For example, MEME is not run in every iteration, because its invocation is very costly. Instead, it is usually defined to run every 100 iterations or so.
