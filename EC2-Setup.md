@@ -14,6 +14,7 @@ Below is old instructions, now all are on the [Installation](installation) page.
   sudo apt-get install python-rpy2
   sudo apt-get install python-beautifulsoup
   sudo apt-get install python-mysqldb
+  sudo apt-get install python-biopython
   sudo apt-get install git
 ```
 
