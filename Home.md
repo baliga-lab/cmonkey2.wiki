@@ -15,7 +15,6 @@ Find here details about the usage of cmonkey-python
 * [Configuration and run options](wiki/configuration-and-run-options)
 * [Standardized Input Data File Formats](wiki/input-file-formats)
 * [Result Database Schema](wiki/database-schema)
-* [Setting up a cMonkey/Python run](wiki/Setting-up-a-cMonkey-Python-run)
 * [MEME Setup](wiki/MEME-Setup)
 * [EC2 Setup](wiki/EC2-Setup)
 * [Preparing STRING files](wiki/preparing-string-files)
