@@ -50,6 +50,16 @@ residual  decimal
 ```
 Stores the residual values for each iteration and cluster.
 
+**cluster_stats**
+
+```SQL
+iteration int
+cluster   int
+num_rows  int
+num_cols  int
+residual  decimal
+```
+
 **motif_infos**
 
 ```SQL
