@@ -65,7 +65,7 @@ Throughout the computation, cmonkey-python writes out its progress into its resu
 
 #### Result data format
 
-Please see details about the result database schema [here](wiki/Database-schema)
+Please see details about the result database schema [here](Database-schema)
 
 #### Viewing results
 
