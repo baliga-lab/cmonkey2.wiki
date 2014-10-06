@@ -69,6 +69,6 @@ Please see details about the result database schema [here](Database-schema)
 
 #### Viewing results
 
-Please see details about how to view results [here](wiki/cmviewer)
+Please see details about how to view results [here](cmviewer)
 
 #### Plugging in cMonkey Results for downstream analysis
