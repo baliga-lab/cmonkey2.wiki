@@ -49,3 +49,10 @@ schedule=15:42:300,100
 ```
 
 The above schedule says "run MEME in iteration 15, 42 and starting from 300, every 100 iterations". These principles can be applied to any setting that defines a schedule, e.g. network scoring, row scoring etc.
+
+### Scaling
+
+The user can specify the strength of the contribution of each scoring module's scores to in each iteration. This can be done through the scaling setting. Currently two ways are allowed:
+
+  1. `scaling_const` specifies a constant weight, given as a number in each iteration over the entire time of the run
+  2. `scaling_rvec` allows the user to specify an R expression that can use the `num_iterations` variable  to generate a vector of weights for each iteration
