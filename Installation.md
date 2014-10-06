@@ -3,7 +3,7 @@
 Installation via git is the best way to keep your copy of cmonkey-python up-to-date. However, there are additional dependencies that you will need to install separately. On Ubuntu, these can all be installed using
 
 ```
-sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup python-mysqldb python-xmlrunner
+sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup python-mysqldb python-xmlrunner python-biopython
 ```
 
 Install git, and download and test the package:
