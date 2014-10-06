@@ -17,6 +17,7 @@ cmonkey-python writes the results of its computation to an SQLite database. This
   num_rows       int
   num_columns    int
   num_clusters   int
+  git_sha        text
 ```
 
 This table represents the current information about a cmonkey run and only stores a single entry that is continuously updated until a run is finished.
@@ -108,3 +109,17 @@ subsequence text
 pvalue     decimal
 ```
 If the run uses a global background file, this table stores the entries that were generated.
+
+**statstypes**
+
+```SQL
+category   text
+name       text
+```
+**iteration_stats**
+
+```SQL
+statstype  int
+iteration  int
+score      decimal
+```
