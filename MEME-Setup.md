@@ -1,6 +1,6 @@
 ## MEME Suite notes
 
-Tested version include 4.3.0, 4.8.1 and 4.9.0 and cmonkey-python can automatically detect the installed version, provided it is in the executable search path. It is recommended to apply all available MEME patches to ensure maximum stability. Please see the installation instructions for MEME for further details.
+The tested and supported MEME versions are 4.3.0, 4.8.x, 4.9.0 and 4.10.x. cmonkey-python can automatically detect the installed version, provided it is in the executable search path. It is recommended to apply all available patches for the used MEME suite to ensure maximum stability. Please see the installation instructions for MEME for further details.
 
 ### MEME 4.3.0
 
@@ -14,4 +14,18 @@ To install this MEME version, the following procedure was used:
   make test
   sudo make install
 </pre>
+
+### MEME 4.8.x and later
+
+Starting from MEME versions 4.8.x, output data formats and switches are slightly different and the settings for building and installation are simpler:
+
+<pre>
+  tar -xvzf meme_&lt;version&gt;.tar.gz; cd meme_&lt;version&gt;
+  ./configure --prefix=&lt;your prefix&gt;
+  make
+  make test
+  sudo make install
+</pre>
+
+
 Place `<your prefix>/bin` in your search path so cmonkey-python can find the MEME tools. You can of course, set the prefix to be anywhere else, as long as you make sure that the MEME tools can be found in the search path later.
