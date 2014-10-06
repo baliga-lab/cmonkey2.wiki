@@ -17,9 +17,14 @@ A current list of available command line options and their meaning in cmonkey.py
 cmonkey.py --help
 ```
 
+## Configuration (.ini) files
 
+cmonkey.py uses .ini files as a generic configuration mechanism for global and scoring specific settings. Global settings are defined in the `[General]`, `[Membership]` and `Scoring` sections while each scoring function can implement its own set of specific configuration settings.
+The specific sections for each scoring functions are typically named after the name of the scoring functions.
 
-## Scheduling
+## Useful configuration constructs
+
+### Scheduling
 
 Scheduling is a central part of cMonkey. It defines in which iterations certain parts of the scoring algorithm will be active. For example, MEME is not run in every iteration, because its invocation is very costly. Instead, it is usually defined to run every 100 iterations or so.
 In order to define MEME to run every 100 iterations starting from iteration 300, we would define it like this:
