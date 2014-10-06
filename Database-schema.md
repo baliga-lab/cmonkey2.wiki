@@ -41,14 +41,6 @@ order_num int
 
 These tables contain the row and column members for each iteration and cluster. The element `order_num` references an `order_num` in its respective `row_names`/`column_names` table.
 
-**cluster_residuals**
-
-```SQL
-iteration int
-cluster   int
-residual  decimal
-```
-Stores the residual values for each iteration and cluster.
 
 **cluster_stats**
 
@@ -59,6 +51,8 @@ num_rows  int
 num_cols  int
 residual  decimal
 ```
+
+Stores the residual values, number of rows and columns for each iteration and cluster.
 
 **motif_infos**
 
