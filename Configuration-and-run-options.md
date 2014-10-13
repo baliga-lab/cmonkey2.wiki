@@ -56,3 +56,32 @@ The user can specify the strength of the contribution of each scoring module's s
 
   1. `scaling_const` specifies a constant weight, given as a number in each iteration over the entire time of the run
   2. `scaling_rvec` allows the user to specify an R expression that can use the `num_iterations` variable  to generate a vector of weights for each iteration
+
+## Scoring pipeline configuration (.json) files
+
+By default, cmonkey uses the default_pipeline.json file to setup a standard scoring pipeline. Users can choose to override the scoring functions used (e.g. for using user-defined scoring functions) by providing their own configuration files.
+
+The general structure of a pipeline configuration file is as documented below:
+
+
+```
+{
+    "row-scoring": {
+        "id": "combiner",
+        "function": { "module": "cmonkey.scoring", "class": "ScoringFunctionCombiner" },
+        "args": {
+            "functions": [
+                { "id": "Rows",
+                  "function": { "module": "cmonkey.microarray", "class": "RowScoringFunction" }
+                },
+                ...
+            ]
+        }
+    },
+    "column-scoring": { "id": "Columns",
+                        "function": { "module": "cmonkey.scoring",
+                                      "class": "ColumnScoringFunction"} }
+}
+```
+
+The current version of the software is tested using a combiner function for row scoring and and a single scoring function for column scoring and this is the recommended setup. It is left to the users to pick the set of scoring functions most suitable to the problem and to provide this in their own .json files. With the --pipeline switch, the the path to the user-defined configuration file can be specified on the command line.
