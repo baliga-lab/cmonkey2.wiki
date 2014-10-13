@@ -19,4 +19,4 @@ Find here details about the usage of cmonkey-python
 * [EC2 Setup](wiki/EC2-Setup)
 * [View statistics in cMonkey Viewer](wiki/cmviewer)
 * [More tips for running, debugging, developing](wiki/more-tips)
-* [Source code documentation](http://networks.systemsbiology.net/static/cmonkey/cmonkey-pydoc/cmonkey.datamatrix.html)
+* [Source code documentation](http://networks.systemsbiology.net/static/cmonkey/cmonkey-pydoc/cmonkey.html)
