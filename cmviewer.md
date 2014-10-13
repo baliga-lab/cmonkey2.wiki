@@ -8,3 +8,5 @@ The views provided are:
   * Network view
   * List of clusters with their residuals and motif e-values
   * Cluster statistics: Genes and conditions in the cluster as well as motifs and their locations
+
+Gaggle microformats for integration with FireGoose/ChromeGoose are also included on the page.
