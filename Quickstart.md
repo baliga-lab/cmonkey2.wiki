@@ -1,4 +1,4 @@
-To demonstrate the general way of working with cmonkey-python, here we run through a quick example. It is assumed that the source code is checked out and the prerequisites are all installed and in place (see [Installation](wiki/installation). The example was tested on a Linux-based system and should also run on a Mac OS X system without modifications.
+To demonstrate the general way of working with cmonkey-python, here we run through a quick example. It is assumed that the source code is checked out and the prerequisites are all installed and in place (see [Installation](wiki/installation)). The example was tested on a Linux-based system and should also run on a Mac OS X system without modifications.
 
 Included in the source code repository is a small data set for Halobacterium salinarum, which completes in comparatively short time. We will use this data set to generate clusters and a web-based report.
 
