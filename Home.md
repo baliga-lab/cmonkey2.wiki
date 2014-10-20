@@ -10,7 +10,7 @@ Below are details about the usage of cMonkey<sub>2</sub>.
 
 * [Quickstart](wiki/quickstart)
 * [Installation](wiki/installation)
-* [Walkthrough of a Complete cMonkey<sub>2</sub> Run](wiki/Walkthrough-of-a-Complete-cMonkey-Run)
+* [Walkthrough of a Complete cMonkey<sub>2</sub> Run](wiki/Walkthrough-of-a-Complete-cMonkey2-Run)
 * [cMonkey<sub>2</sub> Principles](wiki/cMonkey-Principles)
 * [Configuration and run options](wiki/configuration-and-run-options)
 * [Standardized Input Data File Formats](wiki/input-file-formats)
