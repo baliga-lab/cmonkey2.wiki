@@ -1,9 +1,17 @@
-#### Setting up for cMonkey run
+#### Setting up for a cMonkey<sub>2</sub> run
 * Input required
-  The only required input is the gene expression matrix and the KEGG organism code
+  The only required input are 
+    1. The gene expression matrix file (tab-separated values file)
+    2. The KEGG organism code (e.g., <code>eco</code> for <i>E. coli</i>; <code>hal</code> for <i>H. salinarum</i>)
+
+* Input automatically downloaded
+  Given the KEGG organism code, cMonkey<sub>2</sub> downloads the following data from various online databases and caches them locally:
+    1. Genome sequences and annotations (currently from [RSAT](http://embnet.ccg.unam.mx/rsa-tools/)) 
+    3. [Operon membership predictions](http://meta.microbesonline.org/operons) (for prokaryotes)
+    4. [STRING](http://string-db.org) functional gene associations
 
 * Input optional
-  
+  Custom network, genome, or annotation files may be 
 
 #### Starting the run
 
