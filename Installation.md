@@ -1,6 +1,6 @@
 ### Installation (git)
 
-Installation via git is the best way to keep your copy of cmonkey<sub>2</sub> up-to-date. However, there are additional dependencies that you will need to install separately. On Ubuntu, these can all be installed using
+Installation via git is the best way to keep your copy of cMonkey<sub>2</sub> up-to-date. However, there are additional dependencies that you will need to install separately. On Ubuntu, these can all be installed using
 
 ```
 sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup python-mysqldb python-xmlrunner python-biopython
@@ -22,7 +22,7 @@ sudo apt-get install python-cherrypy3 python-routes python-jinja2
 
 ### Installation (Debian package)
 
-To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cmonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.1-1_all.deb).
+To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cMonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.1-1_all.deb).
 
 You can install this together with all dependencies listed above, using
 
@@ -37,9 +37,9 @@ to instruct your Debian/Ubuntu system to install the required dependencies.
 
 ### MEME for motif finding
 
-Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html). cmonkey<sub>2</sub> is compatible with MEME versions XX, XX, and XX-XX.
+Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html). cMonkey<sub>2</sub> is compatible with MEME versions XX, XX, and XX-XX.
 
-The cmonkey<sub>2</sub> distribution contains a MEME installation script which will download, configure, compile, and locally install the relevant MEME suite tools in the current working directory. MEME requires csh. Simply execute
+The cMonkey<sub>2</sub> distribution contains a MEME installation script which will download, configure, compile, and locally install the relevant MEME suite tools in the current working directory. MEME requires csh. Simply execute
 
 ```
 sudo apt-get install csh   ## or tcsh
