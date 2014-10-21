@@ -20,3 +20,11 @@ Below are details about the usage of cMonkey<sub>2</sub>.
 * [View statistics in cMonkey<sub>2</sub> Viewer](wiki/cmviewer)
 * [More tips for running, debugging, developing](wiki/more-tips)
 * [Source code documentation](http://networks.systemsbiology.net/static/cmonkey/cmonkey-pydoc/cmonkey.html)
+
+
+## Discussion groups
+
+We strongly encourage users and developers to ask questions and contribute to the appropriate discussion groups. No question is unworthy:
+
+* [developer](https://groups.google.com/d/forum/cmonkey-dev)
+* [user](https://groups.google.com/d/forum/cmonkey-users) 
