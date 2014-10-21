@@ -7,8 +7,7 @@ You can view your current running or completed cMonkey<sub>2</sub> run using cmv
     python cmviewer/main.py
 ```
 
-The monitoring application will be started and can be viewed by opening a web browser and
-entering the address `http://localhost:8080/`.
+The monitoring application will be started and can be viewed by opening a web browser to the address `http://localhost:8080`.
 
 ## Views
 
