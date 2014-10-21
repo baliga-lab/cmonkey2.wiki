@@ -22,7 +22,7 @@ sudo apt-get install python-cherrypy3 python-routes python-jinja2
 
 ### Installation (Debian package)
 
-To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cMonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.2-1_all.deb).
+To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cMonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.2-1_all.deb) (last update: 10/20/2014).
 
 You can install this together with all dependencies listed above, using
 
