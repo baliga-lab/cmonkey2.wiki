@@ -56,8 +56,8 @@ cmonkey-python --organism <your organism> --ratios <your_ratios.tsv>
 
 ### Uninstall cmonkey-python from your system. 
 
-You can then uninstall all dependencies as needed.
-
 ```
 dpkg -r cmonkey-python
 ```
+
+You can then uninstall all dependencies as needed.
