@@ -37,7 +37,7 @@ to instruct your Debian/Ubuntu system to install the required dependencies.
 
 ### MEME for motif finding
 
-Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html). cMonkey<sub>2</sub> is compatible with MEME versions XX, XX, and XX-XX.
+Note that in order to use MEME, you will need to have MEME installed and available in your <code>$PATH</code>. MEME is available [here](http://ebi.edu.au/ftp/software/MEME/index.html). cMonkey<sub>2</sub> is compatible with MEME versions 4.3.0, 4.8.x, 4.9.x and 4.10.x.
 
 The cMonkey<sub>2</sub> distribution contains a MEME installation script which will download, configure, compile, and locally install the relevant MEME suite tools in the current working directory. MEME requires csh. Simply execute
 
