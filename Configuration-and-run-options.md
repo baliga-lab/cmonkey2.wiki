@@ -1,11 +1,11 @@
-cmonkey-python retrieves its configuration parameters through 2 mechanisms:
+cMonkey<sub>2</sub> retrieves its configuration parameters through 2 mechanisms:
 
-  1. configuration files
+  1. a hierarchy of configuration files
   2. command line options
 
 When the application is started, it will load its default configuration file `default.ini`. It is recommended to leave the settings in this file unmodified.
 
-The user can specify her own settings by providing a custom configuration file and providing the `--config <config file 1> <config file 2>...` option. Only the settings that should be changed need to be provided. Note that it is possible to specify multiple configuration files. In this case, the settings contained in the separate configuration files will be merged.
+Default configuration settings may be overridden by the user with a custom (set of) configuration file(s) and providing the `--config <config file 1> <config file 2>...` command-line option. Only the settings that should be changed need to be provided. Note that it is possible to specify multiple configuration files. In this case, the settings contained in the separate configuration files will be merged.
 
 Some parameters can also be provided on the command line. In general, the settings in the user provided configuration file override the default parameters and command line parameters override configuration file parameters.
 
@@ -19,14 +19,14 @@ cmonkey.py --help
 
 ## Configuration (.ini) files
 
-cmonkey.py uses .ini files as a generic configuration mechanism for global and scoring specific settings. Global settings are defined in the `[General]`, `[Membership]` and `Scoring` sections while each scoring function can implement its own set of specific configuration settings.
+cmonkey.py uses .ini files as a generic configuration mechanism for global and scoring specific settings. Global settings are defined in the `[General]`, `[Membership]` and `[Scoring]` sections while each scoring function can implement its own set of specific configuration settings.
 The specific sections for each scoring functions are typically named after the name of the scoring functions.
 
 ## Useful configuration constructs
 
 ### Scheduling
 
-Scheduling is a central part of cMonkey. It defines in which iterations certain parts of the scoring algorithm will be active. For example, MEME is not run in every iteration, because its invocation is very costly. Instead, it is usually defined to run every 100 iterations or so.
+Scheduling is a central part of cMonkey<sub>2</sub>. It defines in which iterations certain parts of the scoring algorithm will be active. For example, MEME is not run in every iteration, because its invocation is very costly. Instead, it is usually defined to run every 100 iterations or so.
 In order to define MEME to run every 100 iterations starting from iteration 300, we would define it like this:
 
 ```
@@ -34,7 +34,7 @@ In order to define MEME to run every 100 iterations starting from iteration 300,
 schedule=300:100
 ```
 
-Or the user might only want to call meme in iteration 42:
+Or the user might only want to call MEME in iteration 42:
 
 ```
 [MEME]
@@ -85,3 +85,5 @@ The general structure of a pipeline configuration file is as documented below:
 ```
 
 The current version of the software is tested using a combiner function for row scoring and and a single scoring function for column scoring and this is the recommended setup. It is left to the users to pick the set of scoring functions most suitable to the problem and to provide this in their own .json files. With the --pipeline switch, the the path to the user-defined configuration file can be specified on the command line.
+
+More documentation will be forthcoming.
