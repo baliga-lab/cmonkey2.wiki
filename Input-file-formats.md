@@ -1,7 +1,7 @@
 cMonkey uses a number of input files to support its built in scoring functions.
 
 > Note: cMonkey-Python uses a cache directory for data files that are downloaded from the web.
-> You can use this mechanism can be used for specifying your own data, as long as it is in
+> You can use this mechanism for specifying your own data, as long as it is in
 > the same format as specified below.
 >
 > The path is by default `cache`, you can also specify a different location by providing
