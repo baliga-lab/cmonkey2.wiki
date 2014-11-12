@@ -4,10 +4,13 @@ cmonkey-python writes the results of its computation to an SQLite database. This
 
 ### Tables
 
-**Note:** *The tables ending in `_stats` are only used in the cluster_viewer application and are subject to change.*
+**Note 1:** *The tables ending in `_stats` are only used in the cluster_viewer application and are subject to change.*
+
+**Note 2:** *SQLite is different from other RDBMS in that each table has an implicit column `rowid` that acts like an auto incremented integer valued primary key. It is normally not shown in the frontend, but we will add it here for clarity*
 
 **run_infos**
 ```SQL
+  rowid          int
   start_time     timestamp
   finish_time    timestamp
   num_iterations int
@@ -25,6 +28,7 @@ This table represents the current information about a cmonkey run and only store
 **row_names, column_names**
 
 ```SQL
+rowid     int
 order_num int
 name      text
 ```
@@ -34,6 +38,7 @@ These two tables are structurally identical. They reflect the structure of the i
 **row_members, column_members**
 
 ```SQL
+rowid     int
 iteration int
 cluster   int
 order_num int
@@ -45,6 +50,7 @@ These tables contain the row and column members for each iteration and cluster. 
 **cluster_stats**
 
 ```SQL
+rowid     int
 iteration int
 cluster   int
 num_rows  int
@@ -57,6 +63,7 @@ Stores the residual values, number of rows and columns for each iteration and cl
 **motif_infos**
 
 ```SQL
+rowid     int
 iteration int
 cluster   int
 seqtype   text
@@ -69,7 +76,8 @@ Basic information about a motif that cmonkey thinks is associated with a specifi
 **meme_motif_sites**
 
 ```SQL
-motif_info_id int
+rowid         int
+motif_info_id int  /* references motif_infos.rowid */
 seq_name      int
 reverse       boolean
 start         int
@@ -82,7 +90,8 @@ Detailed positional MEME information for a motif.
 
 **motif_annotations**
 ```SQL
-motif_info_id int
+rowid         int
+motif_info_id int  /* references motif_infos.rowid */
 iteration     int
 gene_num      int
 position      int
@@ -95,7 +104,8 @@ Positional information for a motif that was obtained from MAST.
 **motif_pssm_rows**
 
 ```SQL
-motif_info_id int
+rowid         int
+motif_info_id int  /* references motif_infos.rowid */
 iteration     int
 row           int
 a             decimal
@@ -109,20 +119,23 @@ Rows of the PSSM for a motif.
 **global_background**
 
 ```SQL
+rowid       int
 subsequence text
-pvalue     decimal
+pvalue      decimal
 ```
 If the run uses a global background file, this table stores the entries that were generated.
 
 **statstypes**
 
 ```SQL
+rowid      int
 category   text
 name       text
 ```
 **iteration_stats**
 
 ```SQL
+rowid      int
 statstype  int
 iteration  int
 score      decimal
