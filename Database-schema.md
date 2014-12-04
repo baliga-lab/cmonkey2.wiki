@@ -17,6 +17,7 @@ cmonkey-python writes the results of its computation to an SQLite database. This
   last_iteration int
   organism       text
   species        text
+  ncbi_code      int
   num_rows       int
   num_columns    int
   num_clusters   int
