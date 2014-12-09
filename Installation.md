@@ -9,8 +9,8 @@ sudo apt-get install python-numpy python-scipy python-rpy2 python-beautifulsoup 
 Install git, and download and test the package:
 ```
 sudo apt-get install git
-git clone https://github.com/weiju/cmonkey-python.git
-cd cmonkey-python
+git clone https://github.com/baliga-lab/cmonkey2.git
+cd cmonkey2
 ./run_tests.sh
 ```
 
@@ -22,12 +22,12 @@ sudo apt-get install python-cherrypy3 python-routes python-jinja2
 
 ### Installation (Debian package)
 
-To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cMonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey-python_1.0.2-1_all.deb) (last update: 10/20/2014).
+To simplify system setup for [Debian-based systems](https://www.debian.org/misc/children-distros) (including Ubuntu, Mint, etc.), we have also made cMonkey<sub>2</sub> available as a [Debian package](http://networks.systemsbiology.net/gaggle/cmonkey2_1.0.2-1_all.deb) (last update: 10/20/2014).
 
 You can install this together with all dependencies listed above, using
 
 ```
-sudo dpkg -i cmonkey-python*.deb
+sudo dpkg -i cmonkey2*.deb
 ```
 Depending on your configuration, this might result in dpkg reporting dependency issues. In this case, execute
 ```
@@ -48,16 +48,16 @@ tools/install_meme.sh
 
 ### Usage
 
-Using the Debian package will make the <code>cmonkey-python</code> command available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. <code>cmonkey-python</code> creates a <code>cache</code> and <code>out</code> directory in that directory by default.
+Using the Debian package will make the <code>cmonkey2</code> command available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. <code>cmonkey2</code> creates a <code>cache</code> and <code>out</code> directory in that directory by default.
 
 ```
-cmonkey-python --organism <your organism> --ratios <your_ratios.tsv>
+cmonkey2 --organism <your organism> --ratios <your_ratios.tsv>
 ```
 
-### Uninstall cmonkey-python from your system. 
+### Uninstall cmonkey2 from your system. 
 
 ```
-dpkg -r cmonkey-python
+dpkg -r cmonkey2
 ```
 
 You can then uninstall all dependencies as needed.
