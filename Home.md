@@ -16,6 +16,7 @@ Below are details about the usage of cMonkey<sub>2</sub>.
 * [Standardized Input Data File Formats](wiki/input-file-formats)
 * [Result Database Schema](wiki/database-schema)
 * [MEME Setup](wiki/MEME-Setup)
+* [Set Enrichment Setup](wiki/Set-Enrichment-Setup)
 * [EC2 Setup](wiki/EC2-Setup)
 * [View statistics in cMonkey<sub>2</sub> Viewer](wiki/cmviewer)
 * [More tips for running, debugging, developing](wiki/more-tips)
