@@ -13,3 +13,10 @@ The JSON format is as follows:
   ...
 }
 ```
+
+The CSV format is specified like this:
+
+```
+set1,<gene1>;<gene2>;...
+set2,<gene1>;<gene2>;...
+```
