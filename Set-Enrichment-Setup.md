@@ -1,3 +1,15 @@
 ## How to setup set enrichment
 
-TODO
+Set Enrichment is an optional scoring mechanism where the user can provide input files containing genes that are grouped in sets.
+
+Supported set file formats are either JSON or CSV.
+
+The JSON format is as follows:
+
+```JSON
+{
+  "set1": ["<gene1>", "<gene2>", ...],
+  "set2": ["<gene1>", "<gene2>", ...],
+  ...
+}
+```
