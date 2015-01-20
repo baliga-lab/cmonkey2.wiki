@@ -1,11 +1,22 @@
+## Interactive exploration of results
+
+### Via cmViewer
+
+Run statistics, bicluster statistics, views of individual biclusters, and a network visualization are available using the interactive [cMonkey<sub>2</sub> viewer](wiki/cmviewer).
+
+### Via IPython notebook
+
+The [http://ipython.org/](IPython interactive Python console) enables interactive exploration of cMonkey<sub>2</sub> results via an interactive notebook-style interface. This is further facilitated by a cmonkeyobj python module (still in development).
+
+For an example of what is possible, check out [http://nbviewer.ipython.org/gist/dreiss-isb/94eadc69c9dec8ecc4cc](this example IPython notebook).
+
 ## Debugging
 
 ### Interactive Debugging
 
-The IPython interactive Python console provides a lot of features that do not exist in the default Python console. It can be useful for interactive work, debugging, testing, or developing with cmonkey-python. It provides an interactive environment that is similar to the R console for R-cMonkey.
-http://ipython.org/.
+The [http://ipython.org/](IPython interactive Python console) also provides a variety features that do not exist in the default Python console. It can be useful for interactive work, debugging, testing, or developing with cmonkey-python. It provides an interactive environment that is similar to the R console for cMonkeyR.
 
-If either python or ipython are called with the -i switch, cmonkey will stay in the interpreter, which can facilitate debugging. This can be combined with cmonkey-python's `--interactive` switch, e.g. `ipython -i ./cmonkey.py -- --organism hal --ratios example_data/hal/halo_ratios5.tsv --interactive`.
+If either python or ipython are called with the -i switch, cmonkey will remain in the interpreter after running, which can facilitate debugging. This can be combined with cmonkey-python's `--interactive` switch, e.g. `ipython -i ./cmonkey.py -- --organism hal --ratios example_data/hal/halo_ratios5.tsv --interactive`.
 
 This will initialize the run, but stop before scoring, making the object `cmonkey_run` available for interactive access.
 
