@@ -33,7 +33,11 @@ Depending on your configuration, this might result in dpkg reporting dependency 
 ```
 sudo apt-get -f install
 ```
-to instruct your Debian/Ubuntu system to install the required dependencies.
+to instruct your Debian/Ubuntu system to install the required dependencies. Then, to reinstall from nothing, you will have to execute
+```
+sudo rm /usr/lib/python2.7/dist-packages/cmonkey
+sudo dpkg -i cmonkey2*.deb
+```
 
 ### MEME for motif finding
 
