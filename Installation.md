@@ -38,6 +38,7 @@ to instruct your Debian/Ubuntu system to install the required dependencies. Then
 sudo rm /usr/lib/python2.7/dist-packages/cmonkey
 sudo dpkg -i cmonkey2*.deb
 ```
+After installation, the command-line script 'cmonkey2' will be available to execute.
 
 ### MEME for motif finding
 
