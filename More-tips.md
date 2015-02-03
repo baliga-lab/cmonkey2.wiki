@@ -10,7 +10,7 @@ The [IPython interactive Python console](http://ipython.org/) enables interactiv
 
 For an example of what is possible, check out [this example IPython notebook](http://nbviewer.ipython.org/gist/dreiss-isb/94eadc69c9dec8ecc4cc).
 
-Note that cMonkey<sub>2</sub> may also be *run* in an IPython notebook. While this can take a long time, it will also (eventually) enable fully captured cMonkey<sub>2</sub> input and output to be captured and recalled.
+Note that cMonkey<sub>2</sub> may also be *run* in an IPython notebook. While this can take a long time, it will also (eventually) enable fully captured cMonkey<sub>2</sub> input and output to be captured and recalled. We have a preliminary example of this capability [here](http://nbviewer.ipython.org/gist/dreiss-isb/60a6748ffedb7c0f45b2).
 
 ## Debugging
 
