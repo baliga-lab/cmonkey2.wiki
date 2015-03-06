@@ -91,6 +91,7 @@ For a number of organisms, RSAT does not provide the necessary files for a cmonk
 
 **Example:**
 ```
+organism.tab
 feature_names.tab
 feature.tab
 <contig1>.tab
