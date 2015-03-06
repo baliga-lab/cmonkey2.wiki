@@ -34,38 +34,28 @@ is used for several purposes:
   - gene synonyms
   - genomic information
 
-In general, RSAT data files can contain any number of comments that start with "--".
+RSAT provides organism data on a number of sites, where there is usually a web directory
+under a URL that looks like `<BASE_URL>/data/genomes/`
 
-The user can specify the RSAT organism explicitly via the `--rsat_organism` parameter on the command line, otherwise, it will attempt to derive the name through the mandatory KEGG organism code.
+This directory contains many organism directories. The user can specify this RSAT organism explicitly via the `--rsat_organism` parameter on the command line, otherwise, it will attempt to derive the name through the mandatory KEGG organism code. In addition the base url of the RSAT site to be searched can be defined with the `--rsat_base_url` parameter.
 
-#### RSAT organism file
+cmonkey2 expects the following files in an organism directory:
 
-The contents of this file is only used to look for the occurrence of the word "Eukaryota". In
-this case, the organism will be marked as a eukaryote, otherwise, it will be assumed as prokaryote.
+#### RSAT organism file ("organism.tab")
 
-**Example (file name "rsat_Halobacterium_sp"):**
+The contents of this file is used to look for the occurrence of the word "Eukaryota" and derive the NCBI taxonomy id. If the word "Eukaryota" is found, the organism will be marked as a eukaryote, otherwise, it will be assumed as prokaryote.
+
+**Example:**
 
 `64091<TAB>Archaea; Euryarchaeota; Halobacteria; Halobacteriales; Halobacteriaceae; Halobacterium`
 
+#### RSAT feature name files ("feature_names.tab")
 
-#### RSAT names file
-
-cMonkey uses this file to determine the NCBI taxonomy id of the organism. To provide a user-defined names file, it should have the name `rsatnames_<rsat organism name>`.
-Only one line is needed in the format
-
-`<NCBI code><TAB><RSAT organism name><TAB>primary`
-
-**Example (file name "rsatnames_Halobacterium_sp"):**
-
-`64091<TAB>Halobacterium sp. NRC-1<TAB>primary`
-
-#### RSAT feature name files
-
-These files are used by cMonkey to create the synonym table for alternative gene names. It should have the name `<RSAT organism name>_feature_names` and each line has the format
+These files are used by cMonkey to create the synonym table for alternative gene names. Each line has the format
 
 `<Accession ID><TAB><name><primary|alternate>`
 
-**Example (file name "Halobacterium_sp_feature_names"):**
+**Example:**
 ```txt
   NP_045946.1<TAB>VNG7001<TAB>primary
   NP_045946.1<TAB>1446803<TAB>alternate
@@ -74,11 +64,11 @@ These files are used by cMonkey to create the synonym table for alternative gene
   ...
 ```
 
-#### RSAT feature files
+#### RSAT feature files ("feature.tab")
 
 Each line in a feature file contains a gene location for an organism. The important information is are the id, name, contig, strand, start and end position. For each contig listed in this file, there must exist a corresponding contig file.
 
-**Example (file name "Halobacterium_sp_features"):**
+**Example:**
 ```txt
 -- id<TAB>type<TAB>name<TAB>contig<TAB>start<TAB>end<TAB>strand<TAB>description<TAB>chrom_pos<TAB>organism<TAB>GeneID
 NP_045946.1<TAB>CDS<TAB>VNG7001<TAB>NC_001869.1<TAB>363<TAB>812<TAB>R<TAB>hypothetical protein<TAB>complement(363..812)<TAB>Halobacterium sp. NRC-1<TAB>1446803
@@ -90,7 +80,7 @@ NP_045947.1<TAB>CDS<TAB>VNG7002<TAB>NC_001869.1<TAB>834<TAB>1172<TAB>R<TAB>hypot
 
 These files contain the raw genomic sequence in lower case for a specific contig/chromosome that is referenced in the RSAT features file.
 
-**Example (file name "Halobacterium_sp_NC002607.1"):**
+**Example (file name "NC002607.1.tab"):**
 ```txt
 ttgacccactgaatcacgtctgaccgcgcgtacgcggtcacttgcggtgccgttttctttgttaccgacgaccgaccagcgacagccaccgcgcgctcactgccaccaaaagagtcatatcacagccgaccagtttctggaacgttcccgatactggaacggtcctaatgcagtatcccaccctccttccatcgacgccagtcgaatcacgccgccagccaccgtccgccagccggccagaataccgatgactcggcggtctcgtgtcggtgccggcctcgcagccattgtactggccctggccgcagtgtcggctgccgctcc
 ```
