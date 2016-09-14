@@ -86,4 +86,16 @@ The general structure of a pipeline configuration file is as documented below:
 
 The current version of the software is tested using a combiner function for row scoring and and a single scoring function for column scoring and this is the recommended setup. It is left to the users to pick the set of scoring functions most suitable to the problem and to provide this in their own .json files. With the --pipeline switch, the the path to the user-defined configuration file can be specified on the command line.
 
-More documentation will be forthcoming.
+### Tricky topics
+
+#### The cluster is scored very good, but there are no motifs
+
+cmonkey2 will not run MEME if the number of unique sequences for a cluster is less than a certain threshold value. This value is by default configured as
+
+```
+[Membership]
+...
+min_cluster_rows_allowed = 3
+```
+
+If this hides good motifs that otherwise should be there, this number can be set to a lower value to ensure MEME is run on these cluster sequences.
