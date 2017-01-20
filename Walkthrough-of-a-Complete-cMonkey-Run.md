@@ -18,11 +18,11 @@
 
 #### Starting the run
 
-cMonkey<sub>2</sub> is typically started by running the front-end shell script <code>cmonkey.py</code> with additional parameters.
+cMonkey<sub>2</sub> is typically started by running the front-end <code>cmonkey2</code> with additional parameters.
 
 Example:
 
-`./cmonkey.py --organism hal --ratios ratios.tsv`
+`cmonkey2 --organism hal ratios.tsv`
 
 The following phases will be executed:
 
