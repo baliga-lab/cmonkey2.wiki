@@ -1,10 +1,9 @@
 ## Description
 
-You can view your current running or completed cMonkey<sub>2</sub> run using cmviewer. This is a web application that reads the output directory and generates a graphical representation from the data currently presiding there. As described in the (quickstart)[quickstart], cmviewer may be initialized by running
+You can view your current running or completed cMonkey<sub>2</sub> run using `cm2view`. This is a web application that reads the output directory and generates a graphical representation from the data currently presiding there. As described in the (quickstart)[quickstart], cmviewer may be initialized by running
 
 ```bash
-    cd <your cmonkey-python directory>
-    bin/cm2view.sh
+    cm2view --out <your result directory>
 ```
 
 The monitoring application will be started and can be viewed by opening a web browser to the address `http://localhost:8080`.
