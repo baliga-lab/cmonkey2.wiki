@@ -2,7 +2,7 @@
 
 ### Via cm2view
 
-Run statistics, bicluster statistics, views of individual biclusters, and a network visualization are available using the interactive [cMonkey<sub>2</sub> viewer](wiki/cm2view).
+Run statistics, bicluster statistics, views of individual biclusters, and a network visualization are available using the interactive [cMonkey<sub>2</sub> viewer](cm2view).
 
 ### Via IPython notebook
 
