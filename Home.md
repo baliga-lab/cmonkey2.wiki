@@ -17,7 +17,6 @@ Below are details about the usage of cMonkey<sub>2</sub>.
 * [Result Database Schema](wiki/database-schema)
 * [MEME Setup](wiki/MEME-Setup)
 * [Set Enrichment Setup](wiki/Set-Enrichment-Setup)
-* [EC2 Setup](wiki/EC2-Setup)
 * [Visualize results in cMonkey<sub>2</sub> Viewer](wiki/cm2view)
 * [More tips for running, debugging, developing](wiki/more-tips)
 
