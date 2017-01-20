@@ -22,6 +22,6 @@ tools/install_meme.sh
 Installing cmonkey2 makes the commands `cmonkey2`, `cm2view`, `cm2plot` and `cm2export` available. It is recommended that you create a project directory for your run containing your gene expression file and run it from there. <code>cmonkey2</code> will create a <code>cache</code> and <code>out</code> directory in that directory by default.
 
 ```
-cmonkey2 --organism <your organism> --ratios <your_ratios.tsv>
+cmonkey2 --organism <your organism> <your_ratios.tsv>
 ```
 
