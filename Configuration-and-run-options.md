@@ -14,7 +14,7 @@ Some parameters can also be provided on the command line. In general, the settin
 A current list of available command line options and their meaning in cmonkey.py can be retrieved by entering
 
 ```
-cmonkey.py --help
+cmonkey2 --help
 ```
 
 ## Configuration (.ini) files
