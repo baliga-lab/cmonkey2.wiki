@@ -82,6 +82,6 @@ Please see details about the result database schema [here](Database-schema)
 
 #### Viewing results
 
-Please see details about how to view results [here](cmviewer)
+Please see details about how to view results [here](cm2view)
 
 #### Plugging in cMonkey Results for downstream analysis
