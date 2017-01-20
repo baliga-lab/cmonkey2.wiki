@@ -4,7 +4,7 @@ You can view your current running or completed cMonkey<sub>2</sub> run using cmv
 
 ```bash
     cd <your cmonkey-python directory>
-    python cmviewer/main.py
+    bin/cm2view.sh
 ```
 
 The monitoring application will be started and can be viewed by opening a web browser to the address `http://localhost:8080`.
