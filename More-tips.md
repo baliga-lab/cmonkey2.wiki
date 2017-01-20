@@ -18,7 +18,7 @@ Note that cMonkey<sub>2</sub> may also be *run* in an IPython notebook. While th
 
 The [IPython interactive Python console](http://ipython.org/) also provides a variety features that do not exist in the default Python console. It can be useful for interactive work, debugging, testing, or developing with cmonkey-python. It provides an interactive environment that is similar to the R console for cMonkeyR.
 
-If either python or ipython are called with the -i switch, cmonkey will remain in the interpreter after running, which can facilitate debugging. This can be combined with cmonkey-python's `--interactive` switch, e.g. `ipython -i ./cmonkey.py -- --organism hal --ratios example_data/hal/halo_ratios5.tsv --interactive`.
+If either python or ipython are called with the -i switch, cmonkey will remain in the interpreter after running, which can facilitate debugging. This can be combined with cmonkey-python's `--interactive` switch, e.g. `ipython -i bin/cmonkey2 -- --organism hal example_data/hal/halo_ratios5.tsv --interactive`.
 
 This will initialize the run, but stop before scoring, making the object `cmonkey_run` available for interactive access.
 
