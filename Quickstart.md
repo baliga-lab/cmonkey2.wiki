@@ -6,7 +6,7 @@ On the command line, enter the following commands:
 
 ```bash
     cd <your cmonkey-python directory>
-    ./cmonkey.py --ratios halo_ratios5.tsv --organism hal
+    bin/cmonkey2.sh --organism hal example_data/hal/halo_ratios5.tsv 
 ```
 
 The clustering application will now run with its default settings and automatically download the auxiliary data it needs from the web. Please ensure that you have a working internet connection. On our test system (Intel i7, 8 GB RAM), this data set finishes in about 1 hour.
@@ -15,13 +15,13 @@ cMonkey<sub>2</sub> comes with a monitoring application, which automatically rea
 
 ```bash
     cd <your cmonkey-python directory>
-    python cmviewer/main.py
+    bin/cm2view.sh
 ```
 
 The monitoring application will be started and can be viewed by opening a web browser and
-entering the address `http://localhost:8080/1`.
+entering the address `http://localhost:8080/`.
 
-After the run is finished, the results will be available in the directory `your cmonkey-python directory/out` path, which contains among other files contains the important result files:
+After the run is finished, the results will be available in the directory `<your cmonkey-python directory>/out` path, which contains among other files contains the important result files:
 
   * `ratios.tsv.gz` - the normalized input matrix
   * `cmonkey_run.db` - the results of the cmonkey run, stored in sqlite3 format
