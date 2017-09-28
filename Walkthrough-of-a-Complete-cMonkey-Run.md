@@ -22,7 +22,7 @@ cMonkey<sub>2</sub> is typically started by running the front-end <code>cmonkey2
 
 Example:
 
-`cmonkey2 --organism hal http://networks.systemsbiology.net/rsat ratios.tsv`
+`cmonkey2 --organism hal --rsat_base_url http://networks.systemsbiology.net/rsat ratios.tsv`
 
 The following phases will be executed:
 
