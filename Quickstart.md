@@ -6,7 +6,7 @@ On the command line, enter the following commands:
 
 ```bash
     cd <your cmonkey-python directory>
-    bin/cmonkey2.sh --organism hal example_data/hal/halo_ratios5.tsv 
+    bin/cmonkey2.sh --organism hal --rsat_base_url http://networks.systemsbiology.net/rsat example_data/hal/halo_ratios5.tsv 
 ```
 
 The clustering application will now run with its default settings and automatically download the auxiliary data it needs from the web. Please ensure that you have a working internet connection. On our test system (Intel i7, 8 GB RAM), this data set finishes in about 1 hour.
